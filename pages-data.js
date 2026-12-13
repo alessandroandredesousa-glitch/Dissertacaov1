@@ -2326,9 +2326,9 @@ const PAGES_DATA = {
     'trapezios': {
         title: '3.2 Trapézios',
         description: '',
-        videoId: 'PLACEHOLDER',
-        videoDuration: 'a definir',
-        videoDate: 'a gravar',
+        videoId: 'kHHmqQVnCi8',
+        videoDuration: '3:18 minutos',
+        videoDate: '13 de dezembro de 2026',
         videoDescription: 'Trapézios: classificação e propriedades.',
         sectionTitle: '',
         content: `
