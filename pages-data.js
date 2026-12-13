@@ -2184,9 +2184,9 @@ const PAGES_DATA = {
     'base-media': {
         title: '3.4 Base Média do Triângulo e do Trapézio',
         description: '',
-        videoId: 'PLACEHOLDER',
-        videoDuration: 'a definir',
-        videoDate: 'a gravar',
+        videoId: 'oDSikN3hmUo',
+        videoDuration: '4:10 minutos',
+        videoDate: '13 de dezembro de 2026',
         videoDescription: 'Base média do triângulo e do trapézio.',
         sectionTitle: '',
         content: `
