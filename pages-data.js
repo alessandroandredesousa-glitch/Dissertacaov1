@@ -2507,9 +2507,9 @@ const PAGES_DATA = {
     'paralelogramos': {
         title: '3.3 Paralelogramos',
         description: '',
-        videoId: 'PLACEHOLDER',
-        videoDuration: 'a definir',
-        videoDate: 'a gravar',
+        videoId: 'vxAs_xPfrX8',
+        videoDuration: '2:08 minutos',
+        videoDate: '13 de dezembro de 2026',
         videoDescription: 'Paralelogramos: propriedades e diagonais.',
         sectionTitle: '',
         content: `
