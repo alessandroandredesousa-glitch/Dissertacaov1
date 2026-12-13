@@ -2051,9 +2051,9 @@ const PAGES_DATA = {
     'quad-definicoes': {
         title: '3.1 Definições e Propriedades Gerais',
         description: '',
-        videoId: 'PLACEHOLDER',
-        videoDuration: 'a definir',
-        videoDate: 'a gravar',
+        videoId: 'bM3dR8WD5f8',
+        videoDuration: '2:18 minutos',
+        videoDate: '13 de dezembro de 2026',
         videoDescription: 'Definições e propriedades gerais dos quadriláteros.',
         sectionTitle: '',
         content: `
