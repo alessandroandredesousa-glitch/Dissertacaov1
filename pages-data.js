@@ -2017,9 +2017,9 @@ const PAGES_DATA = {
     'distancia-ponto-reta': {
         title: '2.9.4 Distância de Ponto a Reta',
         description: '',
-        videoId: 'PLACEHOLDER',
-        videoDuration: 'a definir',
-        videoDate: 'a gravar',
+        videoId: 'Bs5M__TYPgo',
+        videoDuration: '1:41 minutos',
+        videoDate: '13 de dezembro de 2026',
         videoDescription: 'Distância de ponto a reta e a perpendicular como menor caminho.',
         sectionTitle: '',
         content: `
