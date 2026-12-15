@@ -2897,7 +2897,7 @@ const PAGES_DATA = {
 
     'determinacao-circunferencia': {
         title: '4.2 Determinação de uma Circunferência',
-        description: '', videoId: 'PLACEHOLDER', videoDuration: 'a definir', videoDate: 'a gravar',
+        description: '', videoId: 'VeEJf2PIKhc', videoDuration: '2:22 minutos', videoDate: '15 de dezembro de 2026',
         videoDescription: 'Determinação de uma circunferência por três pontos.', sectionTitle: '',
         content: `
         <div class="math-display">
