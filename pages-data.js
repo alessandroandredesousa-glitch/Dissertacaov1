@@ -2634,9 +2634,9 @@ const PAGES_DATA = {
     'quadrilateros-especiais': {
         title: '3.5 Quadriláteros Especiais',
         description: '',
-        videoId: 'PLACEHOLDER',
-        videoDuration: 'a definir',
-        videoDate: 'a gravar',
+        videoId: 'G32e4TY3B_g',
+        videoDuration: '4:16 minutos',
+        videoDate: '15 de dezembro de 2026',
         videoDescription: 'Quadriláteros especiais: retângulo, losango e quadrado.',
         sectionTitle: '',
         content: `
