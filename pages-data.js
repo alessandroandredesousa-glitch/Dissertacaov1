@@ -2981,7 +2981,7 @@ const PAGES_DATA = {
 
     'reta-circunferencia': {
         title: '4.3 Reta e Circunferência; Reta Tangente',
-        description: '', videoId: 'PLACEHOLDER', videoDuration: 'a definir', videoDate: 'a gravar',
+        description: '', videoId: 'jmRbs7evUeM', videoDuration: '1:56 minutos', videoDate: '15 de dezembro de 2026',
         videoDescription: 'Posições relativas entre reta e circunferência; Teorema da Reta Tangente.', sectionTitle: '',
         content: `
         <div class="math-display">
