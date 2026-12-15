@@ -3069,7 +3069,7 @@ const PAGES_DATA = {
 
     'segmentos-tangentes': {
         title: '4.4 Segmentos Tangentes',
-        description: '', videoId: 'PLACEHOLDER', videoDuration: 'a definir', videoDate: 'a gravar',
+        description: '', videoId: 'r1KMC6wVimM', videoDuration: '2:25 minutos', videoDate: '15 de dezembro de 2026',
         videoDescription: 'Segmentos tangentes; posições relativas de duas circunferências.', sectionTitle: '',
         content: `
         <div class="math-display">
