@@ -2801,7 +2801,7 @@ const PAGES_DATA = {
     // ========== Capítulo 4 — Circunferência e Círculo (em construção) ==========
     'circ-definicoes': {
         title: '4.1 Definições Iniciais',
-        description: '', videoId: 'PLACEHOLDER', videoDuration: 'a definir', videoDate: 'a gravar',
+        description: '', videoId: 'HXGGqr-0tpI', videoDuration: '2:11 minutos', videoDate: '15 de dezembro de 2026',
         videoDescription: 'Circunferência, círculo, corda, arco, raio, diâmetro.', sectionTitle: '',
         content: `
         <div class="math-display">
