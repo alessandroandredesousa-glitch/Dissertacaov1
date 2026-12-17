@@ -3404,7 +3404,7 @@ const PAGES_DATA = {
 
     'arco-capaz': {
         title: '4.6 Arco Capaz',
-        description: '', videoId: 'PLACEHOLDER', videoDuration: 'a definir', videoDate: 'a gravar',
+        description: '', videoId: 'mN9tQJ3MHG4', videoDuration: '2:45 minutos', videoDate: '16 de dezembro de 2026',
         videoDescription: 'Arco capaz.', sectionTitle: '',
         content: `
         <div class="math-display">
