@@ -3165,7 +3165,7 @@ const PAGES_DATA = {
 
     'teorema-pitot': {
         title: '4.4.1 Teorema de Pitot',
-        description: '', videoId: 'PLACEHOLDER', videoDuration: 'a definir', videoDate: 'a gravar',
+        description: '', videoId: 'OqEEJvQ3Qeg', videoDuration: '4:19 minutos', videoDate: '16 de dezembro de 2026',
         videoDescription: 'Teorema de Pitot (quadrilátero circunscritível).', sectionTitle: '',
         content: `
         <div class="math-display">
