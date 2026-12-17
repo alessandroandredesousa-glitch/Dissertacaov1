@@ -3512,7 +3512,7 @@ const PAGES_DATA = {
 
     'quadrilatero-inscritivel': {
         title: '4.7 Quadrilátero Inscritível',
-        description: '', videoId: 'PLACEHOLDER', videoDuration: 'a definir', videoDate: 'a gravar',
+        description: '', videoId: 'McFoism9aK8', videoDuration: '2:44 minutos', videoDate: '16 de dezembro de 2026',
         videoDescription: 'Quadrilátero inscritível (ângulos opostos suplementares).', sectionTitle: '',
         content: `
         <div class="math-display">
