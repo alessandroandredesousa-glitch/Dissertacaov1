@@ -3276,7 +3276,7 @@ const PAGES_DATA = {
 
     'angulos-circunferencia': {
         title: '4.5 Ângulos na Circunferência',
-        description: '', videoId: 'PLACEHOLDER', videoDuration: 'a definir', videoDate: 'a gravar',
+        description: '', videoId: 'IGN8NtCbuQk', videoDuration: '4:23 minutos', videoDate: '16 de dezembro de 2026',
         videoDescription: 'Ângulo central e inscrito; Teorema do Ângulo Inscrito.', sectionTitle: '',
         content: `
         <div class="math-display">
